@@ -1,7 +1,9 @@
 ﻿@{
-    Layout = "~/Views/Shared/_Layout.cshtml";
+    if (ViewBag.ProductID != null)
+    {
+        Layout = "/Views/Shared/_ProductsLayout.cshtml";
+    }
     ViewData["Title"] = "Search Product";
-}
 }
 
 <h1>Search</h1>

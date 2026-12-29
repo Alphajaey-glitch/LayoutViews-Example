@@ -9,9 +9,10 @@ namespace LayoutViewsExample.Controllers
         {
             return View();
         }
-        [Route("search-product")]
-        public IActionResult Search()
+        [Route("search-product/{ProductID?}")]
+        public IActionResult Search(int? productID)
         {
+            ViewBag.ProductID = productID;
             return View();
         }
         [Route("order-product")]
